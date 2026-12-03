@@ -1,1 +1,1 @@
-The repository currently contains a subset of the code used for the analyses presented in this study, with most of the included code available for use. We are continuing to organize and document the remaining code and will add additional scripts to the repository as they become available.
+This repository contains the code used in this study. The associated process and results data are available at https://figshare.com/s/951cb998655155e6a216.
